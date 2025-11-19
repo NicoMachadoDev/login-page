@@ -1,0 +1,135 @@
+body {
+    text-align: center;
+    background-image: url("imgen/ropanina.avif");
+}
+
+
+h1 {
+  color: green;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  background-color: beige;
+  padding: 10px 20px;
+  margin-bottom: 0px;
+  border-radius: 8px;
+  font-size: 50px;
+  display: inline-block;
+}
+
+p {
+    color:beige;
+    background: black;
+    margin-top: 5px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 20px;
+    display: inline-block;
+}
+
+#paraf {
+    color: green;
+    margin-bottom: 0px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 12px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 24px;
+    display: inline-block;
+}
+
+.form {
+   background-color: beige;
+   border: 5px solid black;
+   border-radius: 10px;
+   margin: 5px auto;
+   padding: 20px;
+   width: fit-content;
+   text-align: center;
+}
+
+.form:hover {
+  background-color: khaki;
+  transform: scale(1.1);
+  box-shadow: 5px 5px 5px #333;
+}
+
+#name {
+   background-color: whitesmoke;
+   color:black;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   border-radius: 10px;
+   margin-top: 5px;
+   margin-left: 5px;
+   margin-bottom: 5px;
+   margin-right: 5px;
+}
+
+#email{
+   background-color: whitesmoke;
+   color:black;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   border-radius: 10px;
+   margin: 5px;
+}
+
+input:required {
+  border: 2px solid coral;
+}
+
+input:valid {
+  border-color: green;
+}
+
+input:invalid {
+  border-color: red;
+}
+
+.boton {
+   margin: 5px;
+   background-color: darkgreen;
+   color: beige;
+   border-radius: 10px;
+   cursor: pointer;
+}
+.boton:hover {
+    color:black;
+    border: 2px solid yellow;
+    border-radius: 10px;
+    box-shadow: 0 0.1rem 0.4rem rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+    background-color: yellowgreen;
+}
+
+.boton:focus {
+    color:darkgreen;
+    border: 2px solid yellowgreen;
+    border-radius: 10px;
+    box-shadow: 0 0.1rem 0.4rem rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+    background-color: yellow;
+}
+
+.boton::before {
+  content: "⭐";
+  font-size: 0.75rem;
+}
+
+footer {
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-bottom: 2px solid crimson;
+    font-size: 10px;
+    display: inline-block;
+    margin: 0px;
+    padding: 0px;
+}
+
+footer p {
+   text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-bottom: 2px solid crimson;
+    font-size: 16px;
+    display: inline-block;
+    margin: 0px;
+    padding: 0px;
+}
